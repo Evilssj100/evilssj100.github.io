@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set up Mensajero</title>
+<meta name="description" content="Every missed call gets an instant text in Spanish or English that books the customer. Built for Miami businesses.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Mensajero: every missed call gets a text back">
+<meta property="og:description" content="Missed-call text-back in Spanish and English for Miami businesses.">
+<meta property="og:image" content="https://pending-tunnel.invalid/static/brand/mensajero-social-card-1200.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/"><img src="/static/brand/mensajero-lockup-light.svg" alt="Mensajero"></a><a class="btn" href="/start">Start / Empezar</a></div></header>
+
+<div class="wrap" style="max-width:760px;padding:40px 20px">
+  <h2>Set up your missed-call text line</h2>
+  <p>Five minutes. The texting assistant only uses what you write here, so be specific. You can change it later.</p>
+  
+  <form method="post" action="https://pending-tunnel.invalid/start">
+    <div style="position:absolute;left:-5000px" aria-hidden="true"><input type="text" name="website_url" tabindex="-1" autocomplete="off"></div>
+    <div class="row">
+      <div><label>Business name *</label><input type="text" name="business_name" required value=""></div>
+      <div><label>Type of business</label><input type="text" name="category" placeholder="Med spa, barber, AC repair…" value=""></div>
+    </div>
+    <div class="row">
+      <div><label>Your name</label><input type="text" name="owner_name" value=""></div>
+      <div><label>Your cell (we text you new leads) *</label><input type="tel" name="owner_phone" required placeholder="+13055551234" value=""></div>
+    </div>
+    <div class="row">
+      <div><label>Your email *</label><input type="email" name="owner_email" required value=""></div>
+      <div><label>Business phone customers call</label><input type="tel" name="business_phone" value=""></div>
+    </div>
+    <label>Hours</label><input type="text" name="hours" placeholder="Mon-Fri 9-6, Sat 10-3" value="">
+    <label>Services and prices</label><textarea name="services" placeholder="Men's cut $35, fade $40, beard $15…"></textarea>
+    <label>Common questions and answers</label><textarea name="faq" placeholder="Walk-ins welcome until 5. Free estimates. Parking behind the building…"></textarea>
+    <div class="row">
+      <div><label>Online booking link (optional)</label><input type="url" name="booking_link" placeholder="https://booksy.com/…" value=""></div>
+      <div><label>Average sale per customer ($)</label><input type="number" name="avg_job_value" value="150"></div>
+    </div>
+    <div class="row">
+      <div><label>Legal business name (as registered)</label><input type="text" name="legal_name" value=""></div>
+      <div><label>EIN (leave blank if you're a sole proprietor)</label><input type="text" name="ein" value=""></div>
+    </div>
+    <p class="small">US carriers require every business that sends texts to be registered. We do the paperwork for you with these details.</p>
+    <label>Address</label><input type="text" name="address" value="">
+    <label style="font-weight:400"><input type="checkbox" name="agree" value="1"> I agree to the <a href="/terms" target="_blank">terms</a>, and I'm authorized to forward this business's calls.</label>
+    <p><button class="btn">Continue to payment: $197/month + $297 one-time setup</button></p>
+  </form>
+</div>
+
+<footer><div class="wrap">
+  Mensajero
+  · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a>
+</div></footer>
+</body></html>
