@@ -331,6 +331,11 @@ html:not(.js) .script[data-script="es"],.js .script{display:none}
 .tile:hover{border-color:#c4c4c4;box-shadow:0 34px 60px -34px rgba(10,10,10,.3)}
 .tile__body{padding:22px 26px 28px}
 .tile h3{margin-bottom:6px;font:700 19px/1.25 var(--sans);letter-spacing:-.012em}
+/* what is coming next: dashed where the finished features are solid */
+.soon{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0;padding:17px 34px;border:1px dashed #bdbdbd;border-radius:22px;color:#3d3d3d;font-size:15.5px;line-height:1.45}
+.soon__chip{flex:none;display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:999px;background:var(--ink);color:#fff;font:500 10.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.soon__chip i{width:7px;height:7px;border:1px solid #fff;border-radius:50%;animation:soon 2.6s var(--ease) infinite}
+@keyframes soon{0%{box-shadow:0 0 0 0 rgba(255,255,255,.5)}70%,100%{box-shadow:0 0 0 6px rgba(255,255,255,0)}}
 .tile p{color:var(--gray);font-size:15.5px;line-height:1.55}
 .tile--row{flex-direction:row;align-items:stretch}
 .tile--row .tile__body{flex:0 0 40%;align-self:center;padding:30px 34px}
@@ -483,6 +488,14 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border:2px solid var(
 .ticket__spots{display:flex;align-items:center;gap:12px;color:#a8a8a8;font:500 10.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
 .spots{display:inline-flex;gap:6px}
 .spots i{width:12px;height:12px;border:1px solid rgba(255,255,255,.75);border-radius:50%}
+/* the ticket's stub: what else founding clients get. A perforation runs edge to edge above it. */
+.ticket__perk{position:relative;grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;align-items:start;gap:22px;margin-top:-4px;padding-top:18px}
+@supports (grid-template-columns:subgrid){.ticket__perk{grid-template-columns:subgrid}}
+.ticket__perk::before{content:"";position:absolute;left:-26px;right:-26px;top:0;border-top:1px dashed rgba(255,255,255,.22)}
+.ticket__perk-tag{display:inline-flex;align-items:center;gap:7px;margin-top:5px;padding-left:11px;color:#a8a8a8;font:500 10.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.ticket__perk-tag .ic{flex:none;color:#fff}
+.ticket__perk-text{grid-column:2/-1;color:#c4c4c4;font-size:15.5px;line-height:1.5;text-wrap:pretty}
+.ticket__perk-text b{color:#fff;font-weight:700}
 .next{max-width:1000px;margin:clamp(56px,7vw,96px) auto 0}
 .next__title{margin-bottom:22px;color:#9a9a9a;font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .next__steps{display:grid;grid-template-columns:repeat(3,1fr);padding:0;list-style:none}
@@ -773,10 +786,14 @@ html:not(.js) .est{display:none}
   .tile--row{flex-direction:column-reverse}
   .tile--row .tile__body{flex:auto;align-self:stretch;padding:22px 26px 28px}
   .tile--row .viz{margin:10px 10px 0}
+  .soon{padding:17px 26px}
   .specs__grid,.calc__grid,.faq__grid,.price__in,.signup__grid{grid-template-columns:1fr}
   .specs__head,.faq__head,.summary{position:static}
   .price__list{border-left:0;border-top:1px solid var(--dl)}
   .ticket{grid-template-columns:1fr;justify-items:start;gap:14px}
+  .ticket__perk{justify-self:stretch;grid-template-columns:1fr;gap:8px;margin-top:2px;padding-top:16px}
+  .ticket__perk-tag{margin-top:0;padding-left:0}
+  .ticket__perk-text{grid-column:auto}
   .next__steps{grid-template-columns:1fr;gap:28px}
   .foot__top{grid-template-columns:1fr 1fr}
   .foot__brand{grid-column:1/-1}
@@ -883,6 +900,9 @@ html:not(.js) .est{display:none}
 .wiz__offer-price b{margin-right:4px;color:var(--ink);font:430 40px/1 var(--serif);letter-spacing:-.03em}
 .wiz__offer-price s{margin-left:6px;color:#9a9a9a}
 .wiz__offer .wiz__assure li svg{color:#3f7a50}
+.wiz__perk{display:flex;align-items:flex-start;gap:7px;margin-top:10px;color:var(--gray);font-size:14px;line-height:1.45}
+.wiz__perk .ic{flex:none;margin-top:2.5px;color:var(--ink)}
+.wiz__perk b{color:var(--ink);font-weight:650}
 .wiz__spots{display:flex;align-items:center;gap:12px;margin-top:16px;padding-top:16px;border-top:1px solid var(--ll2);color:#3d3d3d;font-size:14.5px;line-height:1.45}
 .js .signup__grid.is-wiz:is([data-at=intro],[data-at=biz],[data-at=calls],[data-at=reveal]){grid-template-columns:minmax(0,680px);justify-content:center}
 .js .signup__grid.is-wiz:is([data-at=intro],[data-at=biz],[data-at=calls],[data-at=reveal]) .summary{display:none}
