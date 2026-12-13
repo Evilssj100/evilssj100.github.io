@@ -25,8 +25,8 @@
 
 /* ---------- base ---------- */
 *,*::before,*::after{box-sizing:border-box}
-html{background:var(--d0);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:104px}
-body{margin:0;font-family:var(--sans);font-weight:500;font-size:17px;line-height:1.6;color:var(--ink);background:var(--d0);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;overflow-x:hidden}
+html{background:var(--d0);overflow-x:clip;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:104px}
+body{margin:0;font-family:var(--sans);font-weight:500;font-size:17px;line-height:1.6;color:var(--ink);background:var(--d0);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;overflow-x:hidden;overflow-x:clip}
 body.theme-light{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:var(--d0)}
 .theme-light main{flex:1 0 auto;background:#fff}
 img,svg{max-width:100%}
@@ -905,5 +905,5 @@ html:not(.js) .est{display:none}
 .wiz__kicker,.wiz__status{display:flex;align-items:center;gap:9px;margin:0 0 18px;color:var(--gray);font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase}
 .wiz__status i{width:6px;height:6px;border-radius:50%;background:#3f7a50;box-shadow:0 0 0 3px rgba(63,122,80,.15)}
 .js .form.is-wiz{position:relative;isolation:isolate}
-.js .form.is-wiz::before{content:"";position:absolute;inset:-40px -60px;z-index:-1;pointer-events:none;background-image:linear-gradient(var(--l1) 1px,transparent 1px),linear-gradient(90deg,var(--l1) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(70% 60% at 50% 30%,#000,transparent);mask-image:radial-gradient(70% 60% at 50% 30%,#000,transparent)}
+.js .form.is-wiz::before{content:"";position:absolute;inset:-40px 0;z-index:-1;pointer-events:none;background-image:linear-gradient(var(--l1) 1px,transparent 1px),linear-gradient(90deg,var(--l1) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(70% 60% at 50% 30%,#000,transparent);mask-image:radial-gradient(70% 60% at 50% 30%,#000,transparent)}
 .est__num,.est__rows b,.wiz__loss b{font-variant-numeric:tabular-nums}
