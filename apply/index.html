@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/static/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/static/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=5"><script>(function(){var d=document.documentElement,l="en",c=" js";try{var q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("lang");l=q||s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en");if(l!=="es")l="en";if(q)localStorage.setItem("lang",l);var m=localStorage.getItem("motion");if(m==="off"||(m!=="on"&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))c+=" still"}catch(e){}d.lang=l;d.className+=c;var t=d.getAttribute("data-title-"+l);if(t)document.title=t})();</script>
+<link rel="stylesheet" href="/static/style.css?v=7"><script>(function(){var d=document.documentElement,l="en",c=" js";try{var q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("lang");l=q||s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en");if(l!=="es")l="en";if(q)localStorage.setItem("lang",l);var m=localStorage.getItem("motion");if(m==="off"||(m!=="on"&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))c+=" still"}catch(e){}d.lang=l;d.className+=c;var t=d.getAttribute("data-title-"+l);if(t)document.title=t})();</script>
 
 </head>
 <body class="theme-light">
@@ -102,10 +102,10 @@
 
           <div class="est" data-est aria-live="polite">
             <p class="est__label"><span data-l="en" lang="en">Your estimate</span><span data-l="es" lang="es">Tu estimado</span></p>
-            <p class="est__num"><span data-est-rev>$650</span><small><span data-l="en" lang="en">recovered per month</span><span data-l="es" lang="es">recuperados al mes</span></small></p>
+            <p class="est__num"><span class="est__gain">+<span data-est-rev>$650</span></span><small><span data-l="en" lang="en">recovered per month</span><span data-l="es" lang="es">recuperados al mes</span></small></p>
             <ul class="est__rows">
               <li><span><span data-l="en" lang="en">Extra bookings a month</span><span data-l="es" lang="es">Reservas extra al mes</span></span><b data-est-book>4.3</b></li>
-              <li><span><span data-l="en" lang="en">Over a year</span><span data-l="es" lang="es">En un año</span></span><b data-est-year>$7,800</b></li>
+              <li><span><span data-l="en" lang="en">Recovered over a year</span><span data-l="es" lang="es">Recuperado en un año</span></span><b class="est__gainb">+<span data-est-year>$7,800</span></b></li>
               <li data-est-roi><span><span data-l="en" lang="en">Compared with the founding price</span><span data-l="es" lang="es">Frente al precio fundador</span></span><b><span data-est-x>6.7</span>×</b></li>
             </ul>
             <p class="est__fine"><span data-l="en" lang="en">Assumes 1 in 10 missed callers becomes a booking. An estimate, not a promise: your results will vary.</span><span data-l="es" lang="es">Supone que 1 de cada 10 llamadas perdidas termina en una reserva. Es un estimado, no una promesa: tus resultados pueden variar.</span></p>
@@ -173,9 +173,10 @@
         <p class="summary__price"><span>$</span>97<small><span data-l="en" lang="en">a month for 12 months</span><span data-l="es" lang="es">al mes por 12 meses</span></small></p>
         <ul class="summary__rows">
           <li><span><span data-l="en" lang="en">Regular price</span><span data-l="es" lang="es">Precio regular</span></span><b><s>$197</s> <span data-l="en" lang="en">a month</span><span data-l="es" lang="es">al mes</span></b></li>
-          <li><span><span data-l="en" lang="en">One-time setup</span><span data-l="es" lang="es">Instalación, pago único</span></span><b><s>$297</s> <span data-l="en" lang="en">No fee</span><span data-l="es" lang="es">Sin costo</span></b></li>
-          <li><span><span data-l="en" lang="en">Your saving in year one</span><span data-l="es" lang="es">Tu ahorro el primer año</span></span><b>$1,497</b></li>
+          <li><span><span data-l="en" lang="en">One-time setup</span><span data-l="es" lang="es">Instalación, pago único</span></span><b><s>$297</s> <em class="save"><span data-l="en" lang="en">No fee</span><span data-l="es" lang="es">Sin costo</span></em></b></li>
+          <li class="summary__save"><span><span data-l="en" lang="en">You save in year one</span><span data-l="es" lang="es">Te ahorras el primer año</span></span><b>−$1,497</b></li>
           <li><span><span data-l="en" lang="en">Money-back guarantee</span><span data-l="es" lang="es">Garantía de devolución</span></span><b><span data-l="en" lang="en">30 days</span><span data-l="es" lang="es">30 días</span></b></li>
+          <li class="summary__due"><span><span data-l="en" lang="en">Your founding price</span><span data-l="es" lang="es">Tu precio fundador</span></span><b>$97 <span data-l="en" lang="en">a month</span><span data-l="es" lang="es">al mes</span></b></li>
           <li><span><span data-l="en" lang="en">Due today</span><span data-l="es" lang="es">Hoy pagas</span></span><b>$0</b></li>
         </ul>
         <p class="summary__offer"><span class="spots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
