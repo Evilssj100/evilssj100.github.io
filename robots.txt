@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://evilssj100.github.io/sitemap.xml
+Sitemap: https://mensajerohq.com/sitemap.xml
