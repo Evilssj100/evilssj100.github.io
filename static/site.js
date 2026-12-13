@@ -766,7 +766,50 @@
       alertBox.hidden = !msg;
       if (msg) alertBox.scrollIntoView({ behavior: still() ? 'auto' : 'smooth', block: 'center' });
     }
+    /* guided steps: a welcome, one topic per screen, the estimate, then the application itself */
+    var screens = $$('[data-screen]', form), at = 0, grid = form.closest('.signup__grid');
+    var bar = $('[data-wiz-bar]', form), count = $('[data-wiz-count]', form);
+    function go(n, focus) {
+      at = Math.max(0, Math.min(screens.length - 1, n));
+      screens.forEach(function (el, i) { el.classList.toggle('is-on', i === at); });
+      var name = screens[at].getAttribute('data-screen');
+      form.setAttribute('data-at', name);
+      if (grid) grid.setAttribute('data-at', name);
+      if (bar) bar.style.transform = 'scaleX(' + (at / (screens.length - 1)) + ')';
+      if (count) count.textContent = at ? (lang() === 'es' ? 'Paso ' : 'Step ') + at + (lang() === 'es' ? ' de ' : ' of ') + (screens.length - 1) : '';
+      if (focus) {
+        var top = form.getBoundingClientRect().top + win.pageYOffset - 110;
+        if (win.pageYOffset > top) win.scrollTo({ top: top, behavior: still() ? 'auto' : 'smooth' });
+        var first = $('input:not([type=hidden]):not([tabindex="-1"]), textarea', screens[at]);
+        if (first && at) first.focus({ preventScroll: true });
+      }
+    }
+    function screenOf(el) { for (var i = 0; i < screens.length; i++) if (screens[i].contains(el)) return i; return at; }
+    if (screens.length) {
+      form.classList.add('is-wiz');
+      if (grid) grid.classList.add('is-wiz');
+      $$('[data-wiz-next]', form).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          showAlert('');
+          if (screens[at].getAttribute('data-screen') === 'biz' && !f('business_name').value.trim()) {
+            invalid(f('business_name'), tx('name')); return;
+          }
+          go(at + 1, true);
+        });
+      });
+      $$('[data-wiz-back]', form).forEach(function (btn) { btn.addEventListener('click', function () { showAlert(''); go(at - 1, true); }); });
+      form.addEventListener('keydown', function (e) {       // Enter moves on instead of sending half an application
+        if (e.key === 'Enter' && e.target.tagName === 'INPUT' && e.target.type !== 'checkbox' && screens[at].getAttribute('data-screen') !== 'finish') {
+          e.preventDefault();
+          var next = $('[data-wiz-next]', screens[at]) || $('[data-wiz-next]', screens[at].nextElementSibling || form);
+          if (next) next.click();
+        }
+      });
+      var bad = $('[aria-invalid]', form);
+      go(bad ? screenOf(bad) : 0, false);
+    }
     function invalid(input, msg) {
+      if (input && screens.length && screenOf(input) !== at) go(screenOf(input), false);
       $$('[aria-invalid]', form).forEach(function (i) { i.removeAttribute('aria-invalid'); });
       if (input) { input.setAttribute('aria-invalid', 'true'); input.focus({ preventScroll: true }); }
       showAlert(msg);
