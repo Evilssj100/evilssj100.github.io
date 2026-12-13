@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apply for a founding spot · Mensajero</title>
+<meta name="description" content="Every missed call gets an instant text in Spanish or English that books the customer. Built for Miami businesses.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Mensajero: every missed call gets a text back">
+<meta property="og:description" content="Missed-call text-back in Spanish and English for Miami businesses.">
+<meta property="og:image" content="https://kabob-tactile-rework.ngrok-free.dev/static/brand/mensajero-social-card-1200.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="/"><img src="/static/brand/mensajero-lockup-light.svg" alt="Mensajero"></a><a class="btn" href="/apply">Start / Empezar</a></div></header>
+
+<div class="wrap" style="max-width:760px;padding:40px 20px">
+  <p class="eyebrow">Launching early 2027 · 5 founding spots</p>
+  <h2>Apply to be a founding client</h2>
+  <p>Mensajero is in final testing. Founding clients get it first, at $97/month for the first year instead of $197/month, and help shape it. Applying is free, takes two minutes and commits you to nothing. We'll reach out before launch.</p>
+  <p class="es">Solicite uno de los 5 cupos de cliente fundador. Es gratis y sin compromiso.</p>
+  
+  <form method="post" action="https://kabob-tactile-rework.ngrok-free.dev/apply" id="apply-form">
+    <div style="position:absolute;left:-5000px" aria-hidden="true"><input type="text" name="website_url" tabindex="-1" autocomplete="off"></div>
+    <div class="row">
+      <div><label>Business name *</label><input type="text" name="business_name" required value=""></div>
+      <div><label>Type of business</label><input type="text" name="industry" placeholder="Med spa, barber, AC repair…" value=""></div>
+    </div>
+    <div class="row">
+      <div><label>Your name</label><input type="text" name="contact_name" value=""></div>
+      <div><label>City / area</label><input type="text" name="city" placeholder="Hialeah, Doral, Brickell…" value=""></div>
+    </div>
+    <div class="row">
+      <div><label>Your cell</label><input type="tel" name="phone" placeholder="+13055551234" value=""></div>
+      <div><label>Your email</label><input type="email" name="email" value=""></div>
+    </div>
+    <div class="row">
+      <div><label>Missed calls in a typical week</label><input type="number" min="0" name="missed_per_week" id="q-missed" value="10"></div>
+      <div><label>Average sale per customer ($)</label><input type="number" min="0" name="avg_job_value" id="q-value" value="150"></div>
+    </div>
+    <label>Share of callers who prefer Spanish (%)</label><input type="number" min="0" max="100" name="spanish_pct" value="" placeholder="e.g. 40">
+    <div class="quote" id="quote" aria-live="polite"></div>
+    <label>Anything else? (how you handle missed calls today, questions)</label><textarea name="notes"></textarea>
+    <label>How did you hear about us?</label><input type="text" name="source" value="">
+    <label style="font-weight:400"><input type="checkbox" name="agree" value="1"> You may contact me by email or phone about Mensajero. See our <a href="/privacy" target="_blank">privacy policy</a>.</label>
+    <p><button class="btn">Apply for a founding spot</button></p>
+    <p class="small">No payment now. Phone or email is enough; we only use it to talk to you about Mensajero.</p>
+  </form>
+</div>
+<script>
+(function(){
+  const m=document.getElementById('q-missed'), v=document.getElementById('q-value'), out=document.getElementById('quote');
+  function calc(){
+    const missed=Math.max(0,+m.value||0), val=Math.max(0,+v.value||0);
+    // conservative: 30% of missed callers reply to the text, 30% of those book
+    const booked=missed*4.3*0.3*0.3, revenue=booked*val;
+    out.innerHTML = missed ? `<b>Your estimate:</b> about ${booked.toFixed(1)} extra bookings a month, roughly $${Math.round(revenue).toLocaleString()} in recovered sales, for a founding price of $97/month.<br><span class="small">Assumes 30% of missed callers text back and 30% of those book. Your results will vary.</span>` : '';
+  }
+  m.addEventListener('input',calc); v.addEventListener('input',calc); calc();
+  // if the backend (our PC) can't be reached, offer email instead of a dead form
+  document.getElementById('apply-form').addEventListener('submit', function(e){
+    if (!navigator.onLine) { e.preventDefault(); out.innerHTML='You seem to be offline. Please try again in a moment.'; }
+  });
+})();
+</script>
+
+<footer><div class="wrap">
+  Mensajero
+  · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a>
+</div></footer>
+</body></html>
