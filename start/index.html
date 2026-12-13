@@ -1,60 +1,86 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-title-en="Signups open at launch · Mensajero" data-title-es="Las inscripciones abren en el lanzamiento · Mensajero">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Set up Mensajero</title>
-<meta name="description" content="Every missed call gets an instant text in Spanish or English that books the customer. Built for Miami businesses.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Signups open at launch · Mensajero</title>
+<meta name="description" content="When you can't pick up, Mensajero texts your caller back in seconds, answers in English or Spanish, and sends the lead to your phone. Built for Miami businesses.">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=/apply/">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="canonical" href="https://evilssj100.github.io/start/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="Mensajero: every missed call gets a text back">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mensajero">
+<meta property="og:title" content="Mensajero: turn missed calls into booked customers">
 <meta property="og:description" content="Missed-call text-back in Spanish and English for Miami businesses.">
-<meta property="og:image" content="https://kabob-tactile-rework.ngrok-free.dev/static/brand/mensajero-social-card-1200.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css">
+<meta property="og:url" content="https://evilssj100.github.io/start/">
+<meta property="og:image" content="https://evilssj100.github.io/static/brand/mensajero-social-card-1200.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/static/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css?v=5"><script>(function(){var d=document.documentElement,l="en",c=" js";try{var q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("lang");l=q||s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en");if(l!=="es")l="en";if(q)localStorage.setItem("lang",l);var m=localStorage.getItem("motion");if(m==="off"||(m!=="on"&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))c+=" still"}catch(e){}d.lang=l;d.className+=c;var t=d.getAttribute("data-title-"+l);if(t)document.title=t})();</script>
+
 </head>
-<body>
-<header><div class="wrap"><a class="logo" href="/"><img src="/static/brand/mensajero-lockup-light.svg" alt="Mensajero"></a><a class="btn" href="/apply">Start / Empezar</a></div></header>
+<body class="theme-light">
+<a class="skip" href="#main"><span data-l="en" lang="en">Skip to content</span><span data-l="es" lang="es">Saltar al contenido</span></a>
 
-<div class="wrap" style="max-width:760px;padding:40px 20px">
-  <h2>Set up your missed-call text line</h2>
-  <p>Five minutes. The texting assistant only uses what you write here, so be specific. You can change it later.</p>
+
+<header class="nav nav--bare" data-nav>
+  <div class="nav__bar">
+    <a class="nav__logo" href="/" aria-label="Mensajero"><img src="/static/brand/mensajero-lockup-dark.svg" alt="Mensajero" width="130" height="36"></a>
+    
+    <div class="nav__end">
+      
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang-btn="en" aria-pressed="true" aria-label="English">EN</button>
+        <button type="button" data-lang-btn="es" aria-pressed="false" aria-label="Español">ES</button>
+      </div>
+      
+      
+    </div>
+  </div>
   
-  <form method="post" action="https://kabob-tactile-rework.ngrok-free.dev/start">
-    <div style="position:absolute;left:-5000px" aria-hidden="true"><input type="text" name="website_url" tabindex="-1" autocomplete="off"></div>
-    <div class="row">
-      <div><label>Business name *</label><input type="text" name="business_name" required value=""></div>
-      <div><label>Type of business</label><input type="text" name="category" placeholder="Med spa, barber, AC repair…" value=""></div>
-    </div>
-    <div class="row">
-      <div><label>Your name</label><input type="text" name="owner_name" value=""></div>
-      <div><label>Your cell (we text you new leads) *</label><input type="tel" name="owner_phone" required placeholder="+13055551234" value=""></div>
-    </div>
-    <div class="row">
-      <div><label>Your email *</label><input type="email" name="owner_email" required value=""></div>
-      <div><label>Business phone customers call</label><input type="tel" name="business_phone" value=""></div>
-    </div>
-    <label>Hours</label><input type="text" name="hours" placeholder="Mon-Fri 9-6, Sat 10-3" value="">
-    <label>Services and prices</label><textarea name="services" placeholder="Men's cut $35, fade $40, beard $15…"></textarea>
-    <label>Common questions and answers</label><textarea name="faq" placeholder="Walk-ins welcome until 5. Free estimates. Parking behind the building…"></textarea>
-    <div class="row">
-      <div><label>Online booking link (optional)</label><input type="url" name="booking_link" placeholder="https://booksy.com/…" value=""></div>
-      <div><label>Average sale per customer ($)</label><input type="number" name="avg_job_value" value="150"></div>
-    </div>
-    <div class="row">
-      <div><label>Legal business name (as registered)</label><input type="text" name="legal_name" value=""></div>
-      <div><label>EIN (leave blank if you're a sole proprietor)</label><input type="text" name="ein" value=""></div>
-    </div>
-    <p class="small">US carriers require every business that sends texts to be registered. We do the paperwork for you with these details.</p>
-    <label>Address</label><input type="text" name="address" value="">
-    <label style="font-weight:400"><input type="checkbox" name="agree" value="1"> I agree to the <a href="/terms" target="_blank">terms</a>, and I'm authorized to forward this business's calls.</label>
-    <p><button class="btn">Continue to payment: $197/month + $297 one-time setup</button></p>
-  </form>
-</div>
+</header>
 
-<footer><div class="wrap">
-  Mensajero
-  · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a>
-</div></footer>
-</body></html>
+
+<main id="main">
+
+
+<section class="page">
+  <div class="wrap">
+    <div class="thanks">
+      <p class="eyebrow eyebrow--center"><span data-l="en" lang="en">Launching early 2027</span><span data-l="es" lang="es">Lanzamos a inicios de 2027</span></p>
+      <h1 class="h2"><span data-l="en" lang="en">Signups open <em>at launch.</em></span><span data-l="es" lang="es">Las inscripciones abren <em>en el lanzamiento.</em></span></h1>
+      <p><span data-l="en" lang="en">Until then we are taking applications for 5 founding spots. Applying is free and commits you to nothing.</span><span data-l="es" lang="es">Hasta entonces recibimos solicitudes para 5 cupos fundadores. Solicitar es gratis y no te compromete a nada.</span></p>
+      <div class="thanks__links">
+        <a class="btn btn--dark btn--lg" href="/apply/"><span data-l="en" lang="en">Apply for a founding spot</span><span data-l="es" lang="es">Solicita tu cupo fundador</span><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+
+<footer class="foot foot--bare">
+  <div class="wrap">
+    
+    <div class="foot__base">
+      <p>&copy; <span data-year>2026</span> Mensajero · <a href="/terms"><span data-l="en" lang="en">Terms</span><span data-l="es" lang="es">Términos</span></a> · <a href="/privacy"><span data-l="en" lang="en">Privacy</span><span data-l="es" lang="es">Privacidad</span></a></p>
+      <p class="foot__tools">
+        <button type="button" class="linkbtn" data-motion><svg class="ic ic--pause" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg class="ic ic--play" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg><span data-motion-on><span data-l="en" lang="en">Pause animations</span><span data-l="es" lang="es">Pausar animaciones</span></span><span data-motion-off><span data-l="en" lang="en">Play animations</span><span data-l="es" lang="es">Activar animaciones</span></span></button>
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="/static/site.js?v=5" defer onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>

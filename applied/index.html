@@ -1,31 +1,94 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-title-en="Application received · Mensajero" data-title-es="Solicitud recibida · Mensajero">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Application received · Mensajero</title>
-<meta name="description" content="Every missed call gets an instant text in Spanish or English that books the customer. Built for Miami businesses.">
+<meta name="description" content="When you can't pick up, Mensajero texts your caller back in seconds, answers in English or Spanish, and sends the lead to your phone. Built for Miami businesses.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="canonical" href="https://evilssj100.github.io/applied/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="Mensajero: every missed call gets a text back">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mensajero">
+<meta property="og:title" content="Mensajero: turn missed calls into booked customers">
 <meta property="og:description" content="Missed-call text-back in Spanish and English for Miami businesses.">
-<meta property="og:image" content="https://kabob-tactile-rework.ngrok-free.dev/static/brand/mensajero-social-card-1200.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css">
+<meta property="og:url" content="https://evilssj100.github.io/applied/">
+<meta property="og:image" content="https://evilssj100.github.io/static/brand/mensajero-social-card-1200.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/static/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css?v=5"><script>(function(){var d=document.documentElement,l="en",c=" js";try{var q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("lang");l=q||s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en");if(l!=="es")l="en";if(q)localStorage.setItem("lang",l);var m=localStorage.getItem("motion");if(m==="off"||(m!=="on"&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))c+=" still"}catch(e){}d.lang=l;d.className+=c;var t=d.getAttribute("data-title-"+l);if(t)document.title=t})();</script>
+
 </head>
-<body>
-<header><div class="wrap"><a class="logo" href="/"><img src="/static/brand/mensajero-lockup-light.svg" alt="Mensajero"></a><a class="btn" href="/apply">Start / Empezar</a></div></header>
+<body class="theme-light">
+<a class="skip" href="#main"><span data-l="en" lang="en">Skip to content</span><span data-l="es" lang="es">Saltar al contenido</span></a>
 
-<div class="wrap" style="max-width:640px;padding:60px 20px">
-  <h2>Application received. / ¡Recibido!</h2>
-  <p>Thanks for applying to be a founding client. We'll contact you personally before launch to set up a short video call, walk you through it, and confirm your founding price. Nothing is charged until you decide to start.</p>
-  <p class="small">Questions? </p>
-  <p><a href="/">Back to the home page</a></p>
-</div>
 
-<footer><div class="wrap">
-  Mensajero
-  · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a>
-</div></footer>
-</body></html>
+<header class="nav nav--bare" data-nav>
+  <div class="nav__bar">
+    <a class="nav__logo" href="/" aria-label="Mensajero"><img src="/static/brand/mensajero-lockup-dark.svg" alt="Mensajero" width="130" height="36"></a>
+    
+    <div class="nav__end">
+      
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang-btn="en" aria-pressed="true" aria-label="English">EN</button>
+        <button type="button" data-lang-btn="es" aria-pressed="false" aria-label="Español">ES</button>
+      </div>
+      
+      
+    </div>
+  </div>
+  
+</header>
+
+
+<main id="main">
+
+<section class="page">
+  <div class="wrap">
+    <div class="thanks">
+      <div class="thanks__mark" aria-hidden="true"><svg class="ic" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <p class="eyebrow eyebrow--center"><span data-l="en" lang="en">Founding client application</span><span data-l="es" lang="es">Solicitud de cliente fundador</span></p>
+      <h1 class="h2"><span data-l="en" lang="en">Application <em>received.</em></span><span data-l="es" lang="es">Solicitud <em>recibida.</em></span></h1>
+      <p data-applied-has hidden><span data-l="en" lang="en">Thank you. We have the application for</span><span data-l="es" lang="es">Gracias. Ya tenemos la solicitud de</span> <b data-applied-name></b>.</p>
+      <p><span data-l="en" lang="en">We read every application ourselves and will contact you personally before launch. Nothing is charged until you decide to start.</span><span data-l="es" lang="es">Leemos cada solicitud nosotros mismos y te contactaremos personalmente antes del lanzamiento. No se cobra nada hasta que decidas empezar.</span></p>
+
+      <ol class="thanks__steps">
+        <li><b><span data-l="en" lang="en">We review your application</span><span data-l="es" lang="es">Revisamos tu solicitud</span></b><span data-l="en" lang="en">Your numbers tell us how Mensajero would work for your business.</span><span data-l="es" lang="es">Tus números nos dicen cómo funcionaría Mensajero en tu negocio.</span></li>
+        <li><b><span data-l="en" lang="en">A short video call</span><span data-l="es" lang="es">Una videollamada corta</span></b><span data-l="en" lang="en">We show you Mensajero answering a missed call, in English and Spanish, and confirm your founding price.</span><span data-l="es" lang="es">Te mostramos a Mensajero respondiendo una llamada perdida, en inglés y español, y confirmamos tu precio fundador.</span></li>
+        <li><b><span data-l="en" lang="en">You decide</span><span data-l="es" lang="es">Tú decides</span></b><span data-l="en" lang="en">If it is a fit, you take one of the 5 founding spots. If not, you owe nothing.</span><span data-l="es" lang="es">Si te conviene, tomas uno de los 5 cupos fundadores. Si no, no debes nada.</span></li>
+      </ol>
+
+      <div class="thanks__links">
+        <a class="btn btn--dark" href="/"><span data-l="en" lang="en">Back to the home page</span><span data-l="es" lang="es">Volver al inicio</span></a>
+        <a class="btn btn--line" href="/#how"><span data-l="en" lang="en">See how it works</span><span data-l="es" lang="es">Ver cómo funciona</span></a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<footer class="foot foot--bare">
+  <div class="wrap">
+    
+    <div class="foot__base">
+      <p>&copy; <span data-year>2026</span> Mensajero · <a href="/terms"><span data-l="en" lang="en">Terms</span><span data-l="es" lang="es">Términos</span></a> · <a href="/privacy"><span data-l="en" lang="en">Privacy</span><span data-l="es" lang="es">Privacidad</span></a></p>
+      <p class="foot__tools">
+        <button type="button" class="linkbtn" data-motion><svg class="ic ic--pause" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg class="ic ic--play" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg><span data-motion-on><span data-l="en" lang="en">Pause animations</span><span data-l="es" lang="es">Pausar animaciones</span></span><span data-motion-off><span data-l="en" lang="en">Play animations</span><span data-l="es" lang="es">Activar animaciones</span></span></button>
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="/static/site.js?v=5" defer onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>

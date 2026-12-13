@@ -1,74 +1,212 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-title-en="Apply for a founding spot · Mensajero" data-title-es="Solicita tu cupo fundador · Mensajero">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Apply for a founding spot · Mensajero</title>
-<meta name="description" content="Every missed call gets an instant text in Spanish or English that books the customer. Built for Miami businesses.">
+<meta name="description" content="Apply to be one of Mensajero's 5 founding clients: $97 a month for 12 months, no setup fee, 30-day money back. Free to apply, no payment now, two minutes.">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="canonical" href="https://evilssj100.github.io/apply/">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="Mensajero: every missed call gets a text back">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mensajero">
+<meta property="og:title" content="Mensajero: turn missed calls into booked customers">
 <meta property="og:description" content="Missed-call text-back in Spanish and English for Miami businesses.">
-<meta property="og:image" content="https://kabob-tactile-rework.ngrok-free.dev/static/brand/mensajero-social-card-1200.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/static/style.css">
+<meta property="og:url" content="https://evilssj100.github.io/apply/">
+<meta property="og:image" content="https://evilssj100.github.io/static/brand/mensajero-social-card-1200.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/static/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/static/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css?v=5"><script>(function(){var d=document.documentElement,l="en",c=" js";try{var q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("lang");l=q||s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en");if(l!=="es")l="en";if(q)localStorage.setItem("lang",l);var m=localStorage.getItem("motion");if(m==="off"||(m!=="on"&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))c+=" still"}catch(e){}d.lang=l;d.className+=c;var t=d.getAttribute("data-title-"+l);if(t)document.title=t})();</script>
+
 </head>
-<body>
-<header><div class="wrap"><a class="logo" href="/"><img src="/static/brand/mensajero-lockup-light.svg" alt="Mensajero"></a><a class="btn" href="/apply">Start / Empezar</a></div></header>
+<body class="theme-light">
+<a class="skip" href="#main"><span data-l="en" lang="en">Skip to content</span><span data-l="es" lang="es">Saltar al contenido</span></a>
 
-<div class="wrap" style="max-width:760px;padding:40px 20px">
-  <p class="eyebrow">Launching early 2027 · 5 founding spots</p>
-  <h2>Apply to be a founding client</h2>
-  <p>Mensajero is in final testing. Founding clients get it first, at $97/month for the first year instead of $197/month, and help shape it. Applying is free, takes two minutes and commits you to nothing. We'll reach out before launch.</p>
-  <p class="es">Solicite uno de los 5 cupos de cliente fundador. Es gratis y sin compromiso.</p>
+
+<header class="nav nav--bare" data-nav>
+  <div class="nav__bar">
+    <a class="nav__logo" href="/" aria-label="Mensajero"><img src="/static/brand/mensajero-lockup-dark.svg" alt="Mensajero" width="130" height="36"></a>
+    
+    <div class="nav__end">
+      
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang-btn="en" aria-pressed="true" aria-label="English">EN</button>
+        <button type="button" data-lang-btn="es" aria-pressed="false" aria-label="Español">ES</button>
+      </div>
+      
+      
+    </div>
+  </div>
   
-  <form method="post" action="https://kabob-tactile-rework.ngrok-free.dev/apply" id="apply-form">
-    <div style="position:absolute;left:-5000px" aria-hidden="true"><input type="text" name="website_url" tabindex="-1" autocomplete="off"></div>
-    <div class="row">
-      <div><label>Business name *</label><input type="text" name="business_name" required value=""></div>
-      <div><label>Type of business</label><input type="text" name="industry" placeholder="Med spa, barber, AC repair…" value=""></div>
-    </div>
-    <div class="row">
-      <div><label>Your name</label><input type="text" name="contact_name" value=""></div>
-      <div><label>City / area</label><input type="text" name="city" placeholder="Hialeah, Doral, Brickell…" value=""></div>
-    </div>
-    <div class="row">
-      <div><label>Your cell</label><input type="tel" name="phone" placeholder="+13055551234" value=""></div>
-      <div><label>Your email</label><input type="email" name="email" value=""></div>
-    </div>
-    <div class="row">
-      <div><label>Missed calls in a typical week</label><input type="number" min="0" name="missed_per_week" id="q-missed" value="10"></div>
-      <div><label>Average sale per customer ($)</label><input type="number" min="0" name="avg_job_value" id="q-value" value="150"></div>
-    </div>
-    <label>Share of callers who prefer Spanish (%)</label><input type="number" min="0" max="100" name="spanish_pct" value="" placeholder="e.g. 40">
-    <div class="quote" id="quote" aria-live="polite"></div>
-    <label>Anything else? (how you handle missed calls today, questions)</label><textarea name="notes"></textarea>
-    <label>How did you hear about us?</label><input type="text" name="source" value="">
-    <label style="font-weight:400"><input type="checkbox" name="agree" value="1"> You may contact me by email or phone about Mensajero. See our <a href="/privacy" target="_blank">privacy policy</a>.</label>
-    <p><button class="btn">Apply for a founding spot</button></p>
-    <p class="small">No payment now. Phone or email is enough; we only use it to talk to you about Mensajero.</p>
-  </form>
-</div>
-<script>
-(function(){
-  const m=document.getElementById('q-missed'), v=document.getElementById('q-value'), out=document.getElementById('quote');
-  function calc(){
-    const missed=Math.max(0,+m.value||0), val=Math.max(0,+v.value||0);
-    // conservative: 30% of missed callers reply to the text, 30% of those book
-    const booked=missed*4.3*0.3*0.3, revenue=booked*val;
-    out.innerHTML = missed ? `<b>Your estimate:</b> about ${booked.toFixed(1)} extra bookings a month, roughly $${Math.round(revenue).toLocaleString()} in recovered sales, for a founding price of $97/month.<br><span class="small">Assumes 30% of missed callers text back and 30% of those book. Your results will vary.</span>` : '';
-  }
-  m.addEventListener('input',calc); v.addEventListener('input',calc); calc();
-  // if the backend (our PC) can't be reached, offer email instead of a dead form
-  document.getElementById('apply-form').addEventListener('submit', function(e){
-    if (!navigator.onLine) { e.preventDefault(); out.innerHTML='You seem to be offline. Please try again in a moment.'; }
-  });
-})();
-</script>
+</header>
 
-<footer><div class="wrap">
-  Mensajero
-  · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a>
-</div></footer>
-</body></html>
+
+<main id="main">
+
+<section class="page apply">
+  <div class="wrap">
+    <header class="page__head">
+      <p class="eyebrow"><b><span data-l="en" lang="en">Launching early 2027</span><span data-l="es" lang="es">Lanzamos a inicios de 2027</span></b><span data-l="en" lang="en">5 founding spots</span><span data-l="es" lang="es">5 cupos fundadores</span></p>
+      <h1 class="h2"><span data-l="en" lang="en">Apply to be a <em>founding</em> client</span><span data-l="es" lang="es">Solicita ser cliente <em>fundador</em></span></h1>
+      <p><span data-l="en" lang="en">Mensajero launches in early 2027. Founding clients get it first and help shape it: $97 a month for 12 months instead of $197, no setup fee and a 30-day money-back guarantee. Applying is free, takes two minutes and commits you to nothing.</span><span data-l="es" lang="es">Mensajero se lanza a inicios de 2027. Los clientes fundadores lo reciben primero y ayudan a darle forma: $97 al mes durante 12 meses en lugar de $197, sin costo de instalación y con garantía de devolución de 30 días. Solicitar es gratis, toma dos minutos y no te compromete a nada.</span></p>
+    </header>
+
+    <div class="signup__grid">
+      <form class="form" method="post" action="https://kabob-tactile-rework.ngrok-free.dev/apply" id="apply-form" data-apply data-rate="10" data-price="97">
+        
+        <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website_url" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="lang" value="en">
+        <input type="hidden" name="elapsed" value="">
+        <input type="hidden" name="ref" value="">
+        <input type="hidden" name="landing" value="">
+
+        <fieldset data-step>
+          <legend><b>1</b><span data-l="en" lang="en">Your business</span><span data-l="es" lang="es">Tu negocio</span></legend>
+          <div class="field">
+            <label for="f-business"><span data-l="en" lang="en">Business name</span><span data-l="es" lang="es">Nombre del negocio</span></label>
+            <input class="input" id="f-business" type="text" name="business_name" required maxlength="120" autocomplete="organization" value="">
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="f-industry"><span data-l="en" lang="en">Type of business</span><span data-l="es" lang="es">Tipo de negocio</span></label>
+              <input class="input" id="f-industry" type="text" name="industry" maxlength="80" list="industries" data-en-placeholder="Med spa, barber, AC repair" data-es-placeholder="Med spa, barbería, aire acondicionado" placeholder="Med spa, barber, AC repair" value="">
+              <datalist id="industries">
+                <option value="Med spa"><option value="Barbershop"><option value="Hair salon"><option value="Nail salon"><option value="Dental office"><option value="Chiropractor"><option value="AC repair"><option value="Plumbing"><option value="Electrician"><option value="Auto repair"><option value="Auto detailing"><option value="Cleaning service"><option value="Landscaping"><option value="Roofing"><option value="Law office"><option value="Insurance agency"><option value="Real estate"><option value="Restaurant"><option value="Pet grooming"><option value="Photography">
+              </datalist>
+            </div>
+            <div class="field">
+              <label for="f-city"><span data-l="en" lang="en">City or area</span><span data-l="es" lang="es">Ciudad o zona</span></label>
+              <input class="input" id="f-city" type="text" name="city" maxlength="80" autocomplete="address-level2" placeholder="Hialeah, Doral, Brickell" value="">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset data-step>
+          <legend><b>2</b><span data-l="en" lang="en">Your missed calls</span><span data-l="es" lang="es">Tus llamadas perdidas</span></legend>
+          <div class="row2">
+            <div class="field">
+              <label for="q-missed"><span data-l="en" lang="en">Missed calls in a typical week</span><span data-l="es" lang="es">Llamadas perdidas en una semana normal</span></label>
+              <input class="input" id="q-missed" type="number" inputmode="numeric" min="0" max="10000" name="missed_per_week" value="10">
+              <span class="hint"><span data-l="en" lang="en">A rough guess is fine.</span><span data-l="es" lang="es">Un cálculo aproximado basta.</span></span>
+            </div>
+            <div class="field">
+              <label for="q-value"><span data-l="en" lang="en">Average sale per customer ($)</span><span data-l="es" lang="es">Venta promedio por cliente ($)</span></label>
+              <input class="input" id="q-value" type="number" inputmode="numeric" min="0" max="100000" name="avg_job_value" value="150">
+            </div>
+          </div>
+
+          <div class="est" data-est aria-live="polite">
+            <p class="est__label"><span data-l="en" lang="en">Your estimate</span><span data-l="es" lang="es">Tu estimado</span></p>
+            <p class="est__num"><span data-est-rev>$650</span><small><span data-l="en" lang="en">recovered per month</span><span data-l="es" lang="es">recuperados al mes</span></small></p>
+            <ul class="est__rows">
+              <li><span><span data-l="en" lang="en">Extra bookings a month</span><span data-l="es" lang="es">Reservas extra al mes</span></span><b data-est-book>4.3</b></li>
+              <li><span><span data-l="en" lang="en">Over a year</span><span data-l="es" lang="es">En un año</span></span><b data-est-year>$7,800</b></li>
+              <li data-est-roi><span><span data-l="en" lang="en">Compared with the founding price</span><span data-l="es" lang="es">Frente al precio fundador</span></span><b><span data-est-x>6.7</span>×</b></li>
+            </ul>
+            <p class="est__fine"><span data-l="en" lang="en">Assumes 1 in 10 missed callers becomes a booking. An estimate, not a promise: your results will vary.</span><span data-l="es" lang="es">Supone que 1 de cada 10 llamadas perdidas termina en una reserva. Es un estimado, no una promesa: tus resultados pueden variar.</span></p>
+            <p class="est__empty"><span data-l="en" lang="en">Add your missed calls and average sale to see your estimate.</span><span data-l="es" lang="es">Agrega tus llamadas perdidas y tu venta promedio para ver tu estimado.</span></p>
+          </div>
+
+          <div class="field">
+            <label for="f-spanish"><span data-l="en" lang="en">Share of callers who prefer Spanish (%)</span><span data-l="es" lang="es">Clientes que prefieren español (%)</span> <i><span data-l="en" lang="en">optional</span><span data-l="es" lang="es">opcional</span></i></label>
+            <input class="input" id="f-spanish" type="number" inputmode="numeric" min="0" max="100" name="spanish_pct" data-en-placeholder="For example 40" data-es-placeholder="Por ejemplo 40" placeholder="For example 40" value="">
+          </div>
+        </fieldset>
+
+        <fieldset data-step data-any="[name=phone],[name=email]">
+          <legend><b>3</b><span data-l="en" lang="en">How we reach you</span><span data-l="es" lang="es">Cómo te contactamos</span></legend>
+          <div class="field">
+            <label for="f-name"><span data-l="en" lang="en">Your name</span><span data-l="es" lang="es">Tu nombre</span></label>
+            <input class="input" id="f-name" type="text" name="contact_name" maxlength="80" autocomplete="name" value="">
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="f-phone"><span data-l="en" lang="en">Your cell</span><span data-l="es" lang="es">Tu celular</span></label>
+              <input class="input" id="f-phone" type="tel" name="phone" maxlength="32" autocomplete="tel" inputmode="tel" placeholder="305 555 1234" value="">
+            </div>
+            <div class="field">
+              <label for="f-email"><span data-l="en" lang="en">Your email</span><span data-l="es" lang="es">Tu correo</span></label>
+              <input class="input" id="f-email" type="email" name="email" maxlength="254" autocomplete="email" inputmode="email" data-en-placeholder="you@yourbusiness.com" data-es-placeholder="tu@tunegocio.com" placeholder="you@yourbusiness.com" value="">
+            </div>
+          </div>
+          <p class="note"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 10.5h10a1.5 1.5 0 0 1 1.5 1.5v6.5A1.5 1.5 0 0 1 17 20H7a1.5 1.5 0 0 1-1.5-1.5V12A1.5 1.5 0 0 1 7 10.5zM8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg><span><span data-l="en" lang="en">One of the two is enough. We only use it to talk to you about Mensajero.</span><span data-l="es" lang="es">Con uno de los dos basta. Solo lo usamos para hablar contigo sobre Mensajero.</span></span></p>
+        </fieldset>
+
+        <fieldset>
+          <legend><b>4</b><span data-l="en" lang="en">Anything else</span><span data-l="es" lang="es">Algo más</span> <i><span data-l="en" lang="en">optional</span><span data-l="es" lang="es">opcional</span></i></legend>
+          <div class="field">
+            <label for="f-notes"><span data-l="en" lang="en">How do you handle missed calls today? Any questions for us?</span><span data-l="es" lang="es">¿Cómo manejas hoy las llamadas perdidas? ¿Alguna pregunta?</span></label>
+            <textarea class="input" id="f-notes" name="notes" maxlength="2000" rows="4"></textarea>
+          </div>
+          <div class="field">
+            <label for="f-source"><span data-l="en" lang="en">How did you hear about us?</span><span data-l="es" lang="es">¿Cómo supiste de nosotros?</span></label>
+            <input class="input" id="f-source" type="text" name="source" maxlength="200" value="">
+          </div>
+        </fieldset>
+
+        <label class="check"><input type="checkbox" name="agree" value="1" required>
+          <span><span data-l="en" lang="en">You may contact me by email or phone about Mensajero. See our <a href="/privacy" target="_blank" rel="noopener">privacy policy</a>.</span><span data-l="es" lang="es">Pueden contactarme por correo o teléfono sobre Mensajero. Consulta nuestra <a href="/privacy" target="_blank" rel="noopener">política de privacidad</a>.</span></span></label>
+
+        <p class="err" data-form-alert role="alert" hidden></p>
+        <div class="offline" data-offline role="alert" hidden>
+          <p><b><span data-l="en" lang="en">We could not reach our server just now.</span><span data-l="es" lang="es">No pudimos conectar con nuestro servidor.</span></b>
+             <span data-l="en" lang="en">Your answers are saved on this device, so nothing is lost.</span><span data-l="es" lang="es">Tus respuestas quedaron guardadas en este dispositivo, así que no se pierde nada.</span></p>
+          <div class="offline__btns">
+            <button type="button" class="btn btn--dark btn--sm" data-offline-retry><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4.5v4.2h4.2"/></svg><span data-l="en" lang="en">Try again</span><span data-l="es" lang="es">Intentar de nuevo</span></button>
+            <a class="btn btn--line btn--sm" data-offline-mail hidden><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6zM3.5 7.5l8.5 6 8.5-6"/></svg><span data-l="en" lang="en">Email your application</span><span data-l="es" lang="es">Enviar por correo</span></a>
+          </div>
+        </div>
+
+        <div class="form__submit">
+          <button class="btn btn--dark btn--block" type="submit"><span data-l="en" lang="en">Apply for a founding spot</span><span data-l="es" lang="es">Solicita tu cupo fundador</span><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="fine"><span data-l="en" lang="en">No payment now. No card needed. Applying commits you to nothing.</span><span data-l="es" lang="es">Sin pago ahora. Sin tarjeta. Solicitar no te compromete a nada.</span></p>
+        </div>
+      </form>
+
+      <aside class="summary" aria-label="Mensajero">
+        <p class="summary__label"><span data-l="en" lang="en">Founding client</span><span data-l="es" lang="es">Cliente fundador</span></p>
+        <p class="summary__price"><span>$</span>97<small><span data-l="en" lang="en">a month for 12 months</span><span data-l="es" lang="es">al mes por 12 meses</span></small></p>
+        <ul class="summary__rows">
+          <li><span><span data-l="en" lang="en">Regular price</span><span data-l="es" lang="es">Precio regular</span></span><b><s>$197</s> <span data-l="en" lang="en">a month</span><span data-l="es" lang="es">al mes</span></b></li>
+          <li><span><span data-l="en" lang="en">One-time setup</span><span data-l="es" lang="es">Instalación, pago único</span></span><b><s>$297</s> <span data-l="en" lang="en">No fee</span><span data-l="es" lang="es">Sin costo</span></b></li>
+          <li><span><span data-l="en" lang="en">Your saving in year one</span><span data-l="es" lang="es">Tu ahorro el primer año</span></span><b>$1,497</b></li>
+          <li><span><span data-l="en" lang="en">Money-back guarantee</span><span data-l="es" lang="es">Garantía de devolución</span></span><b><span data-l="en" lang="en">30 days</span><span data-l="es" lang="es">30 días</span></b></li>
+          <li><span><span data-l="en" lang="en">Due today</span><span data-l="es" lang="es">Hoy pagas</span></span><b>$0</b></li>
+        </ul>
+        <p class="summary__offer"><span class="spots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span><span data-l="en" lang="en">Only 5 founding spots. We speak with every applicant personally before launch.</span><span data-l="es" lang="es">Solo 5 cupos fundadores. Hablamos personalmente con cada solicitante antes del lanzamiento.</span></span></p>
+        <ol class="summary__steps">
+          <li><span data-l="en" lang="en"><b>You apply.</b> Two minutes, free.</span><span data-l="es" lang="es"><b>Solicitas.</b> Dos minutos, gratis.</span></li>
+          <li><span data-l="en" lang="en"><b>We get in touch.</b> A short video call to show you Mensajero and confirm your founding price.</span><span data-l="es" lang="es"><b>Te contactamos.</b> Una videollamada corta para mostrarte Mensajero y confirmar tu precio fundador.</span></li>
+          <li><span data-l="en" lang="en"><b>You decide.</b> Nothing is charged until you choose to start.</span><span data-l="es" lang="es"><b>Tú decides.</b> No se cobra nada hasta que elijas empezar.</span></li>
+        </ol>
+        <p class="summary__secure"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 2.5V11c0 4.6-2.9 8.3-7 10-4.1-1.7-7-5.4-7-10V5.5L12 3zM9 11.8l2.2 2.2L15 10"/></svg><span><span data-l="en" lang="en">We never sell or share your details.</span><span data-l="es" lang="es">Nunca vendemos ni compartimos tus datos.</span></span></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<footer class="foot foot--bare">
+  <div class="wrap">
+    
+    <div class="foot__base">
+      <p>&copy; <span data-year>2026</span> Mensajero · <a href="/terms"><span data-l="en" lang="en">Terms</span><span data-l="es" lang="es">Términos</span></a> · <a href="/privacy"><span data-l="en" lang="en">Privacy</span><span data-l="es" lang="es">Privacidad</span></a></p>
+      <p class="foot__tools">
+        <button type="button" class="linkbtn" data-motion><svg class="ic ic--pause" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg class="ic ic--play" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg><span data-motion-on><span data-l="en" lang="en">Pause animations</span><span data-l="es" lang="es">Pausar animaciones</span></span><span data-motion-off><span data-l="en" lang="en">Play animations</span><span data-l="es" lang="es">Activar animaciones</span></span></button>
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+<script src="/static/site.js?v=5" defer onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>
