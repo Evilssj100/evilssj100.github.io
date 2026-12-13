@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/static/fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/static/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=9"><script>(function(){var d=document.documentElement,l="en",c=" js";try{var q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("lang");l=q||s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en");if(l!=="es")l="en";if(q)localStorage.setItem("lang",l);var m=localStorage.getItem("motion");if(m==="off"||(m!=="on"&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))c+=" still"}catch(e){}d.lang=l;d.className+=c;var t=d.getAttribute("data-title-"+l);if(t)document.title=t})();</script>
+<link rel="stylesheet" href="/static/style.css?v=10"><script>(function(){var d=document.documentElement,l="en",c=" js";try{var q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("lang");l=q||s||((navigator.language||"en").toLowerCase().indexOf("es")===0?"es":"en");if(l!=="es")l="en";if(q)localStorage.setItem("lang",l);var m=localStorage.getItem("motion");if(m==="off"||(m!=="on"&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))c+=" still"}catch(e){}d.lang=l;d.className+=c;var t=d.getAttribute("data-title-"+l);if(t)document.title=t})();</script>
 
 </head>
 <body class="theme-light">
@@ -65,17 +65,18 @@
         <input type="hidden" name="ref" value="">
         <input type="hidden" name="landing" value="">
 
-        <div class="wiz__top" data-wiz-top aria-hidden="true"><span class="wiz__count" data-wiz-count></span><span class="wiz__bar"><i data-wiz-bar></i></span></div>
+        <div class="wiz__top" data-wiz-top aria-hidden="true"><span class="wiz__count" data-wiz-count></span><span class="wiz__segs" data-wiz-segs><i></i><i></i><i></i><i></i></span></div>
         <p class="err" data-form-alert role="alert" hidden></p>
 
         <div class="wiz__intro" data-screen="intro">
+          <p class="wiz__kicker"><span data-l="en" lang="en">Founding program · 5 spots · 2027</span><span data-l="es" lang="es">Programa fundador · 5 cupos · 2027</span></p>
           <h2 class="h2"><span data-l="en" lang="en">Let’s see what your missed calls <em>are worth.</em></span><span data-l="es" lang="es">Veamos cuánto <em>valen</em> tus llamadas perdidas.</span></h2>
           <p><span data-l="en" lang="en">Three quick questions, about a minute. Then you see your own estimate, and decide if a founding spot is right for you.</span><span data-l="es" lang="es">Tres preguntas rápidas, como un minuto. Luego ves tu propio estimado y decides si un cupo fundador es para ti.</span></p>
           <div class="wiz__nav"><button type="button" class="btn btn--dark btn--lg" data-wiz-next><span data-l="en" lang="en">Start</span><span data-l="es" lang="es">Empezar</span><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
           <ul class="wiz__assure"><li><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-l="en" lang="en">No payment</span><span data-l="es" lang="es">Sin pago</span></li><li><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-l="en" lang="en">No card</span><span data-l="es" lang="es">Sin tarjeta</span></li><li><svg class="ic" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-l="en" lang="en">No commitment</span><span data-l="es" lang="es">Sin compromiso</span></li></ul>
         </div>
 
-        <fieldset data-step data-screen="biz">
+        <fieldset data-step data-screen="biz" data-name-en="Business" data-name-es="Negocio">
           <legend><b>1</b><span data-l="en" lang="en">Your business</span><span data-l="es" lang="es">Tu negocio</span></legend>
           <div class="field">
             <label for="f-business"><span data-l="en" lang="en">Business name</span><span data-l="es" lang="es">Nombre del negocio</span></label>
@@ -97,7 +98,7 @@
         <div class="wiz__nav"><button type="button" class="btn btn--dark" data-wiz-next><span data-l="en" lang="en">Next</span><span data-l="es" lang="es">Siguiente</span><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
         </fieldset>
 
-        <fieldset data-step data-screen="calls">
+        <fieldset data-step data-screen="calls" data-name-en="Calls" data-name-es="Llamadas">
           <legend><b>2</b><span data-l="en" lang="en">Your missed calls</span><span data-l="es" lang="es">Tus llamadas perdidas</span></legend>
           <div class="row2">
             <div class="field">
@@ -119,7 +120,8 @@
         <div class="wiz__nav"><button type="button" class="wiz__back" data-wiz-back><span data-l="en" lang="en">Back</span><span data-l="es" lang="es">Atrás</span></button><button type="button" class="btn btn--dark" data-wiz-next><span data-l="en" lang="en">See my estimate</span><span data-l="es" lang="es">Ver mi estimado</span><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
         </fieldset>
 
-        <div class="wiz__reveal" data-screen="reveal">
+        <div class="wiz__reveal" data-screen="reveal" data-name-en="Estimate" data-name-es="Estimado">
+          <p class="wiz__status"><i aria-hidden="true"></i><span data-l="en" lang="en">Estimate ready · from your numbers</span><span data-l="es" lang="es">Estimado listo · con tus números</span></p>
           <p class="wiz__loss" data-est-loss><span data-l="en" lang="en">Right now, missed calls could be costing you about <b data-est-rev>$650</b> a month.</span><span data-l="es" lang="es">Ahora mismo, las llamadas perdidas podrían costarte unos <b data-est-rev>$650</b> al mes.</span></p>
           <div class="est" data-est aria-live="polite">
             <p class="est__label"><span data-l="en" lang="en">Your estimate</span><span data-l="es" lang="es">Tu estimado</span></p>
@@ -141,7 +143,7 @@
         <div class="wiz__nav"><button type="button" class="wiz__back" data-wiz-back><span data-l="en" lang="en">Back</span><span data-l="es" lang="es">Atrás</span></button><button type="button" class="btn btn--dark" data-wiz-next><span data-l="en" lang="en">Claim my founding spot</span><span data-l="es" lang="es">Quiero mi cupo fundador</span><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
         </div>
 
-        <div data-screen="finish">
+        <div data-screen="finish" data-name-en="Application" data-name-es="Solicitud">
         <fieldset data-step data-any="[name=phone],[name=email]">
           <legend><b>3</b><span data-l="en" lang="en">How we reach you</span><span data-l="es" lang="es">Cómo te contactamos</span></legend>
           <div class="field">
@@ -233,6 +235,6 @@
 </footer>
 
 
-<script src="/static/site.js?v=6" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="/static/site.js?v=7" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

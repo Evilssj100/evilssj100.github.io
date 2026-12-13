@@ -768,15 +768,29 @@
     }
     /* guided steps: a welcome, one topic per screen, the estimate, then the application itself */
     var screens = $$('[data-screen]', form), at = 0, grid = form.closest('.signup__grid');
-    var bar = $('[data-wiz-bar]', form), count = $('[data-wiz-count]', form);
+    var count = $('[data-wiz-count]', form);
+    function countUp() {                                  // the estimate counts up once, like a readout settling
+      if (still() || !win.requestAnimationFrame) return;
+      var els = $$('[data-screen=reveal] [data-est-rev], [data-screen=reveal] [data-est-year]', form);
+      var goals = els.map(function (el) { return parseFloat(el.textContent.replace(/[^0-9.]/g, '')) || 0; }), t0 = 0;
+      function step(ts) {
+        t0 = t0 || ts;
+        var k = Math.min(1, (ts - t0) / 900), e = 1 - Math.pow(1 - k, 3);
+        els.forEach(function (el, i) { el.textContent = money(goals[i] * e); });
+        if (k < 1) requestAnimationFrame(step); else quote();
+      }
+      requestAnimationFrame(step);
+    }
     function go(n, focus) {
       at = Math.max(0, Math.min(screens.length - 1, n));
       screens.forEach(function (el, i) { el.classList.toggle('is-on', i === at); });
       var name = screens[at].getAttribute('data-screen');
       form.setAttribute('data-at', name);
       if (grid) grid.setAttribute('data-at', name);
-      if (bar) bar.style.transform = 'scaleX(' + (at / (screens.length - 1)) + ')';
-      if (count) count.textContent = at ? (lang() === 'es' ? 'Paso ' : 'Step ') + at + (lang() === 'es' ? ' de ' : ' of ') + (screens.length - 1) : '';
+      var total = screens.length - 1, pad = function (n) { return (n < 10 ? '0' : '') + n; };
+      $$('[data-wiz-segs] i', form).forEach(function (seg, i) { seg.classList.toggle('on', i < at); });
+      if (count) count.textContent = at ? pad(at) + ' / ' + pad(total) + '  ·  ' + (screens[at].getAttribute('data-name-' + lang()) || '') : '';
+      if (name === 'reveal') countUp();
       if (focus) {
         var top = form.getBoundingClientRect().top + win.pageYOffset - 110;
         if (win.pageYOffset > top) win.scrollTo({ top: top, behavior: still() ? 'auto' : 'smooth' });
@@ -838,7 +852,10 @@
       offline.scrollIntoView({ behavior: still() ? 'auto' : 'smooth', block: 'center' });
     }
 
-    form.addEventListener('input', function () { quote(); markSections(form); saveDraft(); });
+    form.addEventListener('input', function (e) {
+      quote(); markSections(form); saveDraft();
+      if (e.target.getAttribute('aria-invalid') && e.target.value.trim()) { e.target.removeAttribute('aria-invalid'); showAlert(''); }
+    });
     form.addEventListener('change', function () { markSections(form); });
     quote();
     markSections(form);
